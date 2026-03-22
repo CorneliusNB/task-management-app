@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  --primary: #1c5ff4;
+  --bg-main: #ffffff;
+  --text-main: #111827;
+  --text-muted: #9ca3af;
+  --border-light: #f3f4f6;
+  --surface: #ffffff;
+  --surface-checked: #f8fafc;
+  
+  --badge-today-bg: #e0f2fe;
+  --badge-today-text: #0284c7;
+  
+  --badge-tomorrow-bg: #fef08a;
+  --badge-tomorrow-text: #d97706;
+  
+  --badge-date-bg: #dcfce7;
+  --badge-date-text: #16a34a;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Hanken Grotesk', sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.2s ease;
+}
+
+input {
+  font-family: inherit;
+  transition: border-color 0.2s ease;
+}
+
+.text-bold { font-weight: 700; }
+.text-semibold { font-weight: 600; }
+.text-medium { font-weight: 500; }
+.text-muted { color: var(--text-muted); }
+.text-sm { font-size: 0.875rem; }
+.text-xs { font-size: 0.75rem; }
+.text-2xl { font-size: 1.75rem; }
+
+.flex { display: flex; }
+.items-center { align-items: center; }
+.justify-between { justify-content: space-between; }
+.gap-2 { gap: 0.5rem; }
+.gap-4 { gap: 1rem; }
+.mt-2 { margin-top: 0.5rem; }
+.mt-6 { margin-top: 1.5rem; }
+.mt-8 { margin-top: 2rem; }
+.mt-12 { margin-top: 3rem; }
+.mb-8 { margin-bottom: 2rem; }
+.mb-2 { margin-bottom: 0.5rem; }
+
+.input-field {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border-radius: 0.35rem;
+  border: 1px solid #e5e7eb;
+  font-size: 0.875rem;
+  background: var(--surface);
+  color: var(--text-main);
+}
+
+.input-field::placeholder {
+  color: #adb5bd;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 0.8rem 1.75rem;
+  border-radius: 0.35rem;
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+.task-checkbox {
+  appearance: none;
+  width: 1.25rem;
+  height: 1.25rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 0.2rem;
+  display: grid;
+  place-content: center;
+  cursor: pointer;
+  background: white;
+}
+
+.task-checkbox::before {
+  content: "";
+  width: 0.65em;
+  height: 0.65em;
+  clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+  transform: scale(0);
+  background-color: white;
+  transition: transform 0.1s ease-in-out;
+}
+
+.task-checkbox:checked {
+  background-color: #111827;
+  border-color: #111827;
+}
+
+.task-checkbox:checked::before {
+  transform: scale(1);
+}
+
+.badge {
+  padding: 0.25rem 0.6rem;
+  border-radius: 0.25rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.badge-today {
+  background: var(--badge-today-bg);
+  color: var(--badge-today-text);
+}
+
+.badge-tomorrow {
+  background: var(--badge-tomorrow-bg);
+  color: var(--badge-tomorrow-text);
+}
+
+.badge-date {
+  background: var(--badge-date-bg);
+  color: var(--badge-date-text);
+}
+
+.count-badge {
+  background: #f3f4f6;
+  color: #374151;
+  padding: 0.1rem 0.4rem;
+  border-radius: 0.25rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
